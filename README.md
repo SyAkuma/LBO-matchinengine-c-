@@ -3,7 +3,7 @@
 ## Contributors
 
 - Syed
-- Sufiyan 
+- Muhammed Sufiyan 
 
 ## Overview
 
