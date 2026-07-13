@@ -2,8 +2,8 @@
 
 ## Contributors
 
-- Nguyen Quy Duc
-- Nguyen Van Binh 
+- Syed
+- Sufiyan 
 
 ## Overview
 
